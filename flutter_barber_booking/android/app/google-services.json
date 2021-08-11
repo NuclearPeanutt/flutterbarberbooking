@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1073361449213",
+    "project_id": "flutterbarberbooking-96ce1",
+    "storage_bucket": "flutterbarberbooking-96ce1.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1073361449213:android:04d4e9294bd18fbc9ece94",
+        "android_client_info": {
+          "package_name": "com.example.flutter_barber_booking"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1073361449213-538ld5qrk229tsu24u0bngq3b2oak4r1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.flutter_barber_booking",
+            "certificate_hash": "b502f2be4f373a6b22b4478a01bc3a35c0f90be0"
+          }
+        },
+        {
+          "client_id": "1073361449213-rk06v1ct5mhq167gm0bbaa3paam67c4k.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFjjcgxixl-lT-Cw1VMlbu_AKMgcSdhFY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1073361449213-rk06v1ct5mhq167gm0bbaa3paam67c4k.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
